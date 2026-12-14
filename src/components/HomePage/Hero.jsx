@@ -78,7 +78,7 @@ const Hero = ({ isLoading }) => {
                 View CV
               </button> */}
               <a
-                href="/soumyajit_swe.pdf"
+                href="/soumyajit_amazon_sde1.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
